@@ -1,0 +1,7 @@
+cenario_nome;demanda_anual;custo_unitario;custo_pedido;custo_armazenagem;taxa_obsolescencia;q_min;q_max
+Base RTX-5080 (hipotético);24000;2200;18500;45;0.25;200;2500
+Pedido de baixo custo (hipotético);24000;2200;5000;45;0.25;200;2500
+Obsolescência alta (hipotético);24000;2200;18500;45;0.60;200;2500
+Demanda baixa (hipotético);3000;2200;18500;45;0.25;200;2500
+MOQ ativo - fronteira inferior (hipotético);24000;2200;18500;45;0.25;2000;5000
+Cofre ativo - fronteira superior (hipotético);24000;2200;18500;45;0.25;50;800

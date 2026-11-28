@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Gerados pela execução (o app recria o banco e o log sozinho)
+*.db
+*.log
+
+# Editores / sistema
+.vscode/
+.idea/
+.DS_Store
